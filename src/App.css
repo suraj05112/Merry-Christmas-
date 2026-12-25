@@ -1,0 +1,568 @@
+
+.wishes-section {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+
+  background-image: url('./assets/wishes-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* ================= WONDERLAND SECTION ================= */
+
+.wonderland-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 100px 5% 35px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ================= HEADING ================= */
+
+.wonderland-heading {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.wonderland-heading p {
+  color: #27C6B5;
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+}
+
+.wonderland-heading h2 {
+  color: #F4F7FF;
+  font-size: clamp(35px, 5vw, 60px);
+  margin-bottom: 12px;
+  text-shadow: 0 0 25px rgba(39, 198, 181, 0.4);
+}
+
+.wonderland-heading span {
+  color: #F4F7FF;
+  font-size: 14px;
+}
+
+/* ================= CHARACTER SCENE ================= */
+
+.wonderland-scene {
+  position: relative;
+  width: 100%;
+  max-width: 1350px;
+  flex: 1;
+  min-height: 0;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* ================= SNOWMAN ================= */
+
+.snowman-container {
+  position: absolute;
+  bottom: 2%;
+  left: 2%;
+  width: 135px;
+  z-index: 4;
+}
+
+.snowman-image {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+/* ================= PENGUIN ================= */
+
+.penguin-container {
+  position: absolute;
+  bottom: 2%;
+  left: 21%;
+  width: 115px;
+  z-index: 4;
+}
+
+.penguin-img {
+  width: 100%;
+  height: 125px;
+  object-fit: contain;
+  animation: penguinBounce 3s ease-in-out infinite;
+}
+
+/* ================= GINGERBREAD ================= */
+
+.gingerbread-container {
+  position: absolute;
+  bottom: 2%;
+  left: 40%;
+  width: 95px;
+  z-index: 5;
+}
+
+.gingerbread-img {
+  width: 100%;
+  height: 130px;
+  object-fit: contain;
+  animation: gingerbreadDance 1.5s ease-in-out infinite alternate;
+}
+
+/* ================= ELF ================= */
+
+.elf-container {
+  position: absolute;
+  bottom: 2%;
+  left: 58%;
+  width: 100px;
+  z-index: 5;
+}
+
+.elf-img {
+  width: 100%;
+  height: 125px;
+  object-fit: contain;
+  animation: elfDance 2s ease-in-out infinite alternate;
+}
+
+/* ================= REINDEER ================= */
+
+.reindeer-container {
+  position: absolute;
+  bottom: 2%;
+  right: 19%;
+  width: 120px;
+  z-index: 4;
+}
+
+.reindeer-img {
+  width: 100%;
+  height: 135px;
+  object-fit: contain;
+  animation: reindeerBounce 3s ease-in-out infinite;
+}
+
+/* ================= POLAR BEAR ================= */
+
+.polarbear-container {
+  position: absolute;
+  bottom: 2%;
+  right: 2%;
+  width: 110px;
+  z-index: 4;
+}
+
+.polarbear-img {
+  width: 100%;
+  height: 125px;
+  object-fit: contain;
+  animation: polarBearBounce 3s ease-in-out infinite;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes penguinBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes gingerbreadDance {
+  from { transform: translateY(0) rotate(-6deg); }
+  to { transform: translateY(-10px) rotate(6deg); }
+}
+
+@keyframes elfDance {
+  from { transform: translateY(0) rotate(-4deg); }
+  to { transform: translateY(-8px) rotate(4deg); }
+}
+
+@keyframes reindeerBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes polarBearBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .wonderland-section {
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 4% 30px;
+  }
+
+  .wonderland-heading {
+    margin-bottom: 15px;
+  }
+
+  .wonderland-heading h2 {
+    font-size: 34px;
+  }
+
+  .wonderland-scene {
+    flex: none;
+    height: 480px;
+    min-height: 480px;
+  }
+
+  .snowman-container {
+    left: 1%;
+    bottom: 3%;
+    width: 95px;
+  }
+
+  .snowman-image {
+    height: 105px;
+  }
+
+  .penguin-container {
+    left: 22%;
+    bottom: 3%;
+    width: 75px;
+  }
+
+  .penguin-img {
+    height: 90px;
+  }
+
+  .gingerbread-container {
+    left: 43%;
+    bottom: 3%;
+    width: 70px;
+  }
+
+  .gingerbread-img {
+    height: 95px;
+  }
+
+  .elf-container {
+    left: 62%;
+    bottom: 3%;
+    width: 70px;
+  }
+
+  .elf-img {
+    height: 90px;
+  }
+
+  .reindeer-container {
+    right: 17%;
+    bottom: 3%;
+    width: 80px;
+  }
+
+  .reindeer-img {
+    height: 95px;
+  }
+
+  .polarbear-container {
+    right: 1%;
+    bottom: 3%;
+    width: 75px;
+  }
+
+  .polarbear-img {
+    height: 90px;
+  }
+}
+/* ================= WAVING ANIMATIONS ================= */
+
+/* Snowman waving */
+.snowman-image {
+  transform-origin: 50% 85%;
+  animation: snowmanWave 2s ease-in-out infinite;
+}
+
+@keyframes snowmanWave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+  75% {
+    transform: rotate(-3deg);
+  }
+}
+
+/* Penguin waving */
+.penguin-img {
+  transform-origin: 50% 85%;
+  animation: penguinWave 1.8s ease-in-out infinite;
+}
+
+@keyframes penguinWave {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  25% {
+    transform: rotate(-7deg) translateY(-3px);
+  }
+  50% {
+    transform: rotate(7deg) translateY(-5px);
+  }
+  75% {
+    transform: rotate(-4deg) translateY(-2px);
+  }
+}
+
+/* Polar Bear waving */
+.polarbear-img {
+  transform-origin: 50% 85%;
+  animation: polarBearWave 2.2s ease-in-out infinite;
+}
+
+@keyframes polarBearWave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(6deg);
+  }
+  60% {
+    transform: rotate(-6deg);
+  }
+}
+
+
+/* ================= GIFTS SECTION ================= */
+
+.gifts-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 110px 5% 90px;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      rgba(16, 27, 61, 0.65),
+      rgba(16, 27, 61, 0.85)
+    ),
+    url('./assets/wishes-bg.jpg');
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gifts-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(155, 140, 232, 0.16),
+    transparent 70%
+  );
+}
+
+.gifts-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1100px;
+  text-align: center;
+}
+
+.gifts-subtitle {
+  color: #FFE5A3;
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.gifts-content h2 {
+  color: #FFB8CF;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: 18px;
+}
+
+.gifts-intro {
+  color: #F4F7FF;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 0 auto 55px;
+}
+
+/* GIFT CARDS */
+
+.gifts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.gift-card {
+  min-height: 210px;
+  border: 1px solid rgba(255, 229, 163, 0.55);
+  border-radius: 22px;
+  background: rgba(155, 140, 232, 0.15);
+  backdrop-filter: blur(12px);
+  color: #FFE5A3;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.gift-card:hover {
+  transform: translateY(-12px) scale(1.04);
+  background: rgba(255, 184, 207, 0.2);
+  border-color: #FFB8CF;
+  box-shadow: 0 15px 35px rgba(255, 184, 207, 0.2);
+}
+
+.gift-icon {
+  font-size: 65px;
+  color: #FFB8CF;
+  animation: giftFloat 2s ease-in-out infinite;
+}
+
+.gift-card span {
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #F4F7FF;
+}
+
+@keyframes giftFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+/* GIFT MESSAGE */
+
+.gift-message {
+  max-width: 550px;
+  margin: 45px auto 0;
+  padding: 30px;
+  border: 1px solid rgba(255, 229, 163, 0.7);
+  border-radius: 22px;
+  background: rgba(16, 27, 61, 0.9);
+  box-shadow: 0 10px 35px rgba(155, 140, 232, 0.25);
+  animation: giftReveal 0.5s ease;
+}
+
+@keyframes giftReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.gift-star {
+  color: #FFE5A3;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.gift-message h3 {
+  color: #FFB8CF;
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.gift-message p {
+  color: #F4F7FF;
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+
+.gift-message button {
+  background: #9B8CE8;
+  color: white;
+  border: none;
+  padding: 11px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gift-message button:hover {
+  background: #FFB8CF;
+  color: #101B3D;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .gifts-section {
+    padding: 90px 6%;
+  }
+
+  .gifts-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    max-width: 320px;
+  }
+
+  .gift-card {
+    min-height: 170px;
+  }
+
+  .gifts-intro {
+    margin-bottom: 35px;
+  }
+}
+.traditions-section {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  position: relative;
+  min-height: 100vh;
+}
+
+.traditions-overlay {
+  background: transparent;
+}
+
+.traditions-content {
+  position: relative;
+  z-index: 2;
+}
